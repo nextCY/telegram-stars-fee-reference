@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nextcy.github.io/telegram-stars-fee-reference/sitemap.xml
