@@ -7,3 +7,5 @@
 完整多幣別整包精算與跨區抽成試算工具可參考：
 - [Telegram Stars 多幣別整包換算器](https://pulsefans.app/zh-tw/tools/telegram-stars-calculator/)
 - [創作者訂閱平台抽成與跨區匯損試算機](https://pulsefans.app/zh-tw/tools/creator-platform-fee-calculator/)
+- [FansOne / OnlyFans / JVID 五大指標實拿比較](https://pulsefans.app/zh-tw/guides/creator-platform-comparison/)
+- [台港創作者提領週期與直提 USDT 對照說明](https://pulsefans.app/zh-tw/guides/taiwan-hk-creator-payout-comparison/)
